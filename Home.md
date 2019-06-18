@@ -9,7 +9,7 @@ g
 * fl;ds sdjlf
 * sdfsdf
 
-$t^2 + t^2 = \cos(t)$
+\(t^2 + t^2 = \cos(t)\)
 
 \[
 454+454^35454
