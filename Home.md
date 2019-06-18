@@ -9,6 +9,8 @@ g
 * fl;ds sdjlf
 * sdfsdf
 
+:<math>c^2=a^2+b^2-2ab\cos C, \, </math>
+
 \(t^2 + t^2 = \cos(t)\)
 
 \[
